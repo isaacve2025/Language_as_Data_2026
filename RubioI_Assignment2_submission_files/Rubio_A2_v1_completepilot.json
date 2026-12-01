@@ -1,0 +1,2569 @@
+{
+  "contains": [
+    {
+      "creator": "Isaac Rubio Vivas",
+      "total": 38,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection1",
+      "label": "KH",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection1-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a1",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→↑Well I smoked for thirty years ↑cigarrettes,"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=9.393,12.525",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a159",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "A:::nd ↓uh::,  s:::: at some time in 2011 I ↑think, .hhh I:: ran into an add of ↑something (0.2) of ↑someone,  who did  ↓uh::, h-he wrote he did a course in →het ↑hypnosis "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=12.525,29.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a160",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→↑A::nd he was offering himself as a ↑hypnotherapist (0.2)  um::: on the basis of no cure no ↑pay ((clears throat))"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=29.550,42.375",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a161",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": " →                    [  A::nd he  ] said fa:: or he ↓wrote >If you have something you wanna ↑resolve<, just ↑contact me."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=42.400,50.544",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a17",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": ".hhh ↑U::m (0.6) not really (0.4) "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=58.245,62.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a163",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→>First of all< it was no cure no pay so hh well. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=62.550,66.409",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a20",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "                                          [  heh heh  ] "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=67.983,70.500",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a164",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": ".hhh How bad can it be?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=70.500,73.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a165",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "U-or yeah (0.6) no financial risk (0.2)"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=73.000,76.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a166",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→.hhh >And I was thinking yeah what kind of resolve?< and of::, >first thing that immediately popped< into my uh::: head was (0.2) .hhh oh quitting smoking  "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=76.550,85.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a167",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→I already did several efforts, a::ll to no avail."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=85.000,91.037",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a28",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "four, five, six."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=93.393,94.934",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a30",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "And actually I: quit smoking for like (0.6) one and a half years? "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=98.606,103.900",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a168",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "But then yeah (0.6) .hhh I saw a cigarrette a::nd if you smoke ↑one well, you're done. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=103.900,111.786",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a34",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "↑[  m::hm  ]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=117.016,117.786",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a35",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[through your nose?]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=125.085,126.305",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a36",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "                                                                                                                                                       [ o::h ] y-you were a pretend smoker heh heh"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=137.180,141.501",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a37",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "↓No, yeah."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=152.016,153.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a174",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Then it's easy to quit (0.4) .hhh because the nicotine never gets into your bloodstream."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=153.000,158.803",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a39",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "But, I went u::h to this guy (0.6) here in Amsterdam,"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=163.409,168.525",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a175",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→First had a u-uh try out session what hypnosis really ↑is and how it ↑feels, half an hour, "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=168.525,177.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a176",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "And then I said um ok and we planned a second ↑session, also half an ↑hour (0.6)  a week ↓later, "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=177.000,185.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a177",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→And I went there and u::h afterwards I said oh, so now I'm supposed to not smoke ↓anymore, "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=185.000,192.975",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a178",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→But >on the elevator ↑down<, first thing in that I was thinking of was oh yeah noon-now uh now I can't smoke a cigarrette huh?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=192.975,201.032",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a54",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Yeah, so"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=202.327,203.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a55",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→ But, as I smoked the first cigarrete, the smoke tasted aw:::ful."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=204.768,210.533",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a56",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "> I couldn't even finish it<."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=211.426,213.081",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a59",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": " U::h filter cigarrettes."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=215.871,217.868",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a61",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→Uh, Marlboro."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=220.704,221.868",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a140",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "heh heh               "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=223.142,224.300",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a62",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "=↑­­­­No ↑no, the strongest ones are Gauloises, the french ones, ↑really (1.0) they're heavy."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=226.147,232.196",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a76",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Yeah well."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=237.618,238.388",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a77",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "I don't even think it's sold here, yeah."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=240.819,243.429",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a79",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Yeah"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=247.819,248.614",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a83",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": " O::h. (1.6) "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=263.584,265.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a183",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→I never (0.2) saw that here on the shop."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=265.450,268.196",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a94",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Yeah well] "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=279.421,280.075",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a181",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "How old do you think I am? heh heh"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=280.075,285.196",
+              "type": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "creator": "Isaac Rubio Vivas",
+      "total": 29,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection2",
+      "label": "IR",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection2-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a9",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": ".hhh Okay ↓so::: (0.2) let's talk about ↓your:: (0.3) how you quit smoking."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=0.716,7.983",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a13",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "                        [Which is::]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=42.360,43.442",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a15",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→But that sounds a little (0.8) suspicious, no?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=51.737,55.050",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a162",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Like didn't you have second thoughts?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=55.050,57.360",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a22",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "$A(h)nything you can get for [free, right?]$"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=66.597,69.060",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a29",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→Heh heh h(h)ow many times you've tried to quit ↓smoking."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=90.305,93.229",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a31",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "heh heh"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=95.214,96.603",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a42",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "I think I only had a brief period of smoking when I was in my ↑twenties"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=112.655,117.025",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a169",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": " [I thought I] looked ↓cool heh heh  "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=117.025,120.025",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a170",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Bu::t I was never really (0.4) able to-to smoke, right? "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=120.025,124.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a171",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→[    Like I-I just        ] (0,2) yeah like I put the thing in between my lips and I pretended I was ↑smoking, "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=124.475,130.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a172",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→But I never really managed to, you know, b(h)reathe the smoke through your nostrils like like people do [bu::t]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=130.475,138.360",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a46",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→Well I smelled like cigarrettes, right? "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=142.319,144.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a173",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "And (0.4) yeah i-it wasn't I cannot even say that I:: had to quit the habit because >I never really developed it<. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=144.475,152.557",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a47",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Yeah, lucky ↑me heh heh "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=159.016,162.060",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a57",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Really?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=210.798,211.393",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a58",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "What kind of cigarrettes did you ↓smoke?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=213.590,215.770",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a60",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Any particular brand?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=218.770,220.213",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a63",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "((puke sound)) "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=222.060,223.114",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a141",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→Those were the strongest ones, I:::="
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=223.786,225.787",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a66",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Well I remember I used to-to like u::h Lucky Strike.  "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=233.066,237.393",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a78",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": ">That's an American brand< I don't think you have that, here."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=238.819,241.606",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a80",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": ">↓Yeah ↓yeah<"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=243.606,244.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a179",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "It's probably a-an American thing anyway. hh"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=244.450,248.017",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a82",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→[But um] (0.4)  They were kind of u:::h (0.4) the first to introduce like the the >flavored cigarrettes you know? "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=248.213,257.250",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a180",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "The ones that you::< (0.4) could breaK the ↑filter and change to a specific flavor?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=257.250,263.409",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a91",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Yeah yeah th-that was >you know< back when Jesus walked the earth way before $w(h)ay before$ um Whatsapp and way before electronic cigarrettes like [uh::] "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=268.403,279.997",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a97",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Oh well (0.8) "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=285.426,287.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a182",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "→I think we sum together quite a bunch of years now heh heh"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=287.000,290.014",
+              "type": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "creator": "Isaac Rubio Vivas",
+      "total": 38,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection3",
+      "label": "DialogueAct_KH",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection3-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a185",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=9.393,12.525",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a186",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=12.525,29.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a188",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=29.550,42.375",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a189",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=42.400,50.544",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a194",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ANSWER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=58.245,62.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a195",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=62.550,66.409",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a199",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "OTHER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=67.983,70.500",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a196",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=70.500,73.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a197",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=73.000,76.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a201",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=76.550,85.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a202",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=85.000,91.037",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a203",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ANSWER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=93.393,94.934",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a207",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=98.606,103.900",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a208",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=103.900,111.786",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a211",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=117.016,117.786",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a214",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=125.085,126.305",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a215",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=137.180,141.501",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a218",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=152.016,153.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a219",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=153.000,158.803",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a223",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=163.409,168.525",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a224",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=168.525,177.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a225",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=177.000,185.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a226",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=185.000,192.975",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a227",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=192.975,201.032",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a228",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=202.327,203.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a229",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=204.768,210.533",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a230",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ANSWER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=211.426,213.081",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a233",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ANSWER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=215.871,217.868",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a234",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ANSWER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=220.704,221.868",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a235",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "OTHER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=223.142,224.300",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a240",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=226.147,232.196",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a241",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=237.618,238.388",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a242",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=240.819,243.429",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a245",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=247.819,248.614",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a246",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "EXPRESSIVE"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=263.584,265.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a253",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=265.450,268.196",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a254",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=279.421,280.075",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a255",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=280.075,285.196",
+              "type": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "creator": "Isaac Rubio Vivas",
+      "total": 29,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection4",
+      "label": "DialogueAct_IR",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection4-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a187",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "DIRECTIVE"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=0.716,7.983",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a190",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "OTHER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=42.360,43.442",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a192",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=51.737,55.050",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a193",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=55.050,57.360",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a198",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=66.597,69.060",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a204",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=90.305,93.229",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a205",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "OTHER"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=95.214,96.603",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a209",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=112.655,117.025",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a210",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=117.025,120.025",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a212",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=120.025,124.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a216",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=124.475,130.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a217",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=130.475,138.360",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a220",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=142.319,144.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a221",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=144.475,152.557",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a222",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=159.016,162.060",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a231",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=210.798,211.393",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a232",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=213.590,215.770",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a236",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "QUESTION"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=218.770,220.213",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a237",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "EXPRESSIVE"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=222.060,223.114",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a238",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=223.786,225.787",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a243",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=233.066,237.393",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a244",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=238.819,241.606",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a247",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=243.606,244.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a248",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=244.450,248.017",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a249",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=248.213,257.250",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a250",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=257.250,263.409",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a256",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=268.403,279.997",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a257",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "ACKNOWLEDGEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=285.426,287.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a258",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "STATEMENT"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=287.000,290.014",
+              "type": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "creator": "Isaac Rubio ",
+      "total": 10,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection5",
+      "label": "Pilot_KH",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection5-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a259",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "SYN_ORDER[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=9.393,12.525",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a276",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=12.525,29.550",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a260",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=29.550,42.375",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a295",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=62.550,66.409",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a261",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=76.550,85.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a267",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=85.000,91.037",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a289",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PREP_TRANS[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=168.525,177.000",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a277",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "SYN_ORDER[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=185.000,192.975",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a278",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PREP_TRANS[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=192.975,201.032",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a279",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PREP_TRANS[NL]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=265.450,268.196",
+              "type": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "creator": "Isaac Rubio ",
+      "total": 10,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection6",
+      "label": "Pilot_IR",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#collection6-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a262",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PRAG_CF[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=51.737,55.050",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a268",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "SYN_ORDER[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=90.305,93.229",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a271",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=120.025,124.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a285",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PREP_TRANS[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=124.475,130.450",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a286",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PRAG_CF[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=142.319,144.475",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a272",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=144.475,152.557",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a293",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PRAG_CF[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=210.798,211.393",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a297",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "PRAG_CF[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=213.590,215.770",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a291",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "SYN_ORDER[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=248.213,257.250",
+              "type": "Audio"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e#a275",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "LEX_CALQUE[SP]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "audio/x-wav",
+              "id": "file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav#t=287.000,290.014",
+              "type": "Audio"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "type": "Container",
+  "@context": [
+    "http://www.w3.org/ns/anno.jsonld",
+    "http://www.w3.org/ns/ldp.jsonld"
+  ]
+}

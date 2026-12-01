@@ -1,0 +1,173 @@
+Output created: 11/23/26 14:57:32
+
+NaN	: a kappa value of "NaN" usually indicates a division by zero
+0	: a kappa value of "0" replaces a value < 0 (negative kappa), as opposed to the value "0.000"
+
+Number of files involved: 2
+Number of selected tiers: 2
+Number of pairs of tiers in the comparison: 2
+Required minimal overlap percentage: 60%
+
+Global results of all files and all tiers:
+value	kappa	kappa_max	raw agreement
+ACKNOWLEDGEMENT	1.0000	1.0000	1.0000
+ANSWER	0.8810	0.8810	0.9851
+CLARIFICATION	0.0000	0.0000	0.9701
+DIRECTIVE	1.0000	1.0000	1.0000
+EXPRESSIVE	0.4846	1.0000	0.9701
+OTHER	0.7341	1.0000	0.9701
+QUESTION	0.8102	0.8102	0.9403
+STATEMENT	0.8514	0.8514	0.9254
+
+Global kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.8300	0.8725	0.8806
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.8299	0.8725	0.8806
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	ACKNOWLEDGEMENT	ANSWER	CLARIFICATION	DIRECTIVE	EXPRESSIVE	OTHER	QUESTION	STATEMENT	Unmatched	
+ACKNOWLEDGEMENT	18	0	0	0	0	0	0	0	0	
+ANSWER	0	8	0	0	2	0	0	0	0	
+CLARIFICATION	0	0	0	0	0	0	0	0	0	
+DIRECTIVE	0	0	0	2	0	0	0	0	0	
+EXPRESSIVE	0	0	0	0	2	2	0	0	0	
+OTHER	0	0	0	0	0	6	2	0	0	
+QUESTION	0	0	0	0	0	0	22	0	0	
+STATEMENT	0	0	4	0	0	0	6	60	0	
+Unmatched	0	0	0	0	0	0	0	0	0	
+
+
+Global per value agreement table:
+ACKNOWLEDGEMENT
+18	0
+0	116
+
+ANSWER
+8	0
+2	124
+
+CLARIFICATION
+0	4
+0	130
+
+DIRECTIVE
+2	0
+0	132
+
+EXPRESSIVE
+2	2
+2	128
+
+OTHER
+6	2
+2	124
+
+QUESTION
+22	8
+0	104
+
+STATEMENT
+60	0
+10	64
+
+======================================================
+Overall results per tier combination
+
+Tier combination: DialogueAct_IR:DialogueAct_IR
+Per value:
+value	kappa	kappa_max	raw agreement
+ACKNOWLEDGEMENT	1.0000	1.0000	1.0000
+CLARIFICATION	0.0000	0.0000	0.9655
+DIRECTIVE	1.0000	1.0000	1.0000
+EXPRESSIVE	0.0000	0.0000	0.9655
+OTHER	0.4630	1.0000	0.9310
+QUESTION	0.9169	0.9169	0.9655
+STATEMENT	0.9308	0.9308	0.9655
+
+Overall kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.8482	0.8988	0.8966
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.8482	0.8988	0.8966
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	ACKNOWLEDGEMENT	CLARIFICATION	DIRECTIVE	EXPRESSIVE	OTHER	QUESTION	STATEMENT	Unmatched	
+ACKNOWLEDGEMENT	6	0	0	0	0	0	0	0	
+CLARIFICATION	0	0	0	0	0	0	0	0	
+DIRECTIVE	0	0	2	0	0	0	0	0	
+EXPRESSIVE	0	0	0	0	2	0	0	0	
+OTHER	0	0	0	0	2	2	0	0	
+QUESTION	0	0	0	0	0	16	0	0	
+STATEMENT	0	2	0	0	0	0	26	0	
+Unmatched	0	0	0	0	0	0	0	0	
+------------------------------------------------------
+
+Tier combination: DialogueAct_KH:DialogueAct_KH
+Per value:
+value	kappa	kappa_max	raw agreement
+ACKNOWLEDGEMENT	1.0000	1.0000	1.0000
+ANSWER	0.8742	0.8742	0.9737
+CLARIFICATION	0.0000	0.0000	0.9737
+EXPRESSIVE	0.6545	0.6545	0.9737
+OTHER	1.0000	1.0000	1.0000
+QUESTION	0.6275	0.6275	0.9211
+STATEMENT	0.7918	0.7918	0.8947
+
+Overall kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.8113	0.8113	0.8684
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.8113	0.8113	0.8684
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	ACKNOWLEDGEMENT	ANSWER	CLARIFICATION	EXPRESSIVE	OTHER	QUESTION	STATEMENT	Unmatched	
+ACKNOWLEDGEMENT	12	0	0	0	0	0	0	0	
+ANSWER	0	8	0	2	0	0	0	0	
+CLARIFICATION	0	0	0	0	0	0	0	0	
+EXPRESSIVE	0	0	0	2	0	0	0	0	
+OTHER	0	0	0	0	4	0	0	0	
+QUESTION	0	0	0	0	0	6	0	0	
+STATEMENT	0	0	2	0	0	6	34	0	
+Unmatched	0	0	0	0	0	0	0	0	
+------------------------------------------------------
+
+End of global results.
+################################################
+
+Results per individual tier combination: kappa,	kappa_max,	raw agreement
+File 1: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_IR.eaf Tier 1: DialogueAct_IR
+File 2: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_AH.eaf Tier 2: DialogueAct_IR
+ACKNOWLEDGEMENT	1.0000	1.0000	1.0000
+CLARIFICATION	0.0000	0.0000	0.9655
+DIRECTIVE	1.0000	1.0000	1.0000
+EXPRESSIVE	0.0000	0.0000	0.9655
+OTHER	0.4630	1.0000	0.9310
+QUESTION	0.9169	0.9169	0.9655
+STATEMENT	0.9308	0.9308	0.9655
+
+File 1: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_IR.eaf Tier 1: DialogueAct_KH
+File 2: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_AH.eaf Tier 2: DialogueAct_KH
+ACKNOWLEDGEMENT	1.0000	1.0000	1.0000
+ANSWER	0.8742	0.8742	0.9737
+CLARIFICATION	0.0000	0.0000	0.9737
+EXPRESSIVE	0.6545	0.6545	0.9737
+OTHER	1.0000	1.0000	1.0000
+QUESTION	0.6275	0.6275	0.9211
+STATEMENT	0.7918	0.7918	0.8947
+

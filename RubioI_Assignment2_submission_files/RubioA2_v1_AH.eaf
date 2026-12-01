@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2026-11-26T14:52:37+01:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/Isaac_audio_450.wav"
+            MIME_TYPE="audio/x-wav" RELATIVE_MEDIA_URL="../Isaac_audio_450.wav"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:44477bd6-9963-4e44-8b2b-902749ab8c1e</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">255</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="716"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="7983"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="9393"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="12525"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="12525"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="29550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="29550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="42360"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="42375"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="42400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="43442"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="50544"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="51737"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="55050"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="55050"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="57360"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="58245"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="62550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="62550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="66409"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="66597"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="67980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="67983"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="69060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="70500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="70500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="70500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="73000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="73000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="76540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="76550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="76550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="85000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="85000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="85000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="90305"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="91037"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="93229"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="93393"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="94934"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="95214"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="95220"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="96603"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="96610"/>
+        <TIME_SLOT TIME_SLOT_ID="ts45" TIME_VALUE="98606"/>
+        <TIME_SLOT TIME_SLOT_ID="ts46" TIME_VALUE="103900"/>
+        <TIME_SLOT TIME_SLOT_ID="ts47" TIME_VALUE="103900"/>
+        <TIME_SLOT TIME_SLOT_ID="ts48" TIME_VALUE="111786"/>
+        <TIME_SLOT TIME_SLOT_ID="ts49" TIME_VALUE="112655"/>
+        <TIME_SLOT TIME_SLOT_ID="ts50" TIME_VALUE="117016"/>
+        <TIME_SLOT TIME_SLOT_ID="ts51" TIME_VALUE="117025"/>
+        <TIME_SLOT TIME_SLOT_ID="ts52" TIME_VALUE="117025"/>
+        <TIME_SLOT TIME_SLOT_ID="ts53" TIME_VALUE="117786"/>
+        <TIME_SLOT TIME_SLOT_ID="ts54" TIME_VALUE="120025"/>
+        <TIME_SLOT TIME_SLOT_ID="ts55" TIME_VALUE="120025"/>
+        <TIME_SLOT TIME_SLOT_ID="ts56" TIME_VALUE="124475"/>
+        <TIME_SLOT TIME_SLOT_ID="ts57" TIME_VALUE="124475"/>
+        <TIME_SLOT TIME_SLOT_ID="ts58" TIME_VALUE="125085"/>
+        <TIME_SLOT TIME_SLOT_ID="ts59" TIME_VALUE="126305"/>
+        <TIME_SLOT TIME_SLOT_ID="ts60" TIME_VALUE="130450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts61" TIME_VALUE="130475"/>
+        <TIME_SLOT TIME_SLOT_ID="ts62" TIME_VALUE="137180"/>
+        <TIME_SLOT TIME_SLOT_ID="ts63" TIME_VALUE="138360"/>
+        <TIME_SLOT TIME_SLOT_ID="ts64" TIME_VALUE="141501"/>
+        <TIME_SLOT TIME_SLOT_ID="ts65" TIME_VALUE="142319"/>
+        <TIME_SLOT TIME_SLOT_ID="ts66" TIME_VALUE="144475"/>
+        <TIME_SLOT TIME_SLOT_ID="ts67" TIME_VALUE="144475"/>
+        <TIME_SLOT TIME_SLOT_ID="ts68" TIME_VALUE="152016"/>
+        <TIME_SLOT TIME_SLOT_ID="ts69" TIME_VALUE="152557"/>
+        <TIME_SLOT TIME_SLOT_ID="ts70" TIME_VALUE="153000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts71" TIME_VALUE="153000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts72" TIME_VALUE="158803"/>
+        <TIME_SLOT TIME_SLOT_ID="ts73" TIME_VALUE="159016"/>
+        <TIME_SLOT TIME_SLOT_ID="ts74" TIME_VALUE="162060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts75" TIME_VALUE="163409"/>
+        <TIME_SLOT TIME_SLOT_ID="ts76" TIME_VALUE="168525"/>
+        <TIME_SLOT TIME_SLOT_ID="ts77" TIME_VALUE="168525"/>
+        <TIME_SLOT TIME_SLOT_ID="ts78" TIME_VALUE="177000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts79" TIME_VALUE="177000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts80" TIME_VALUE="185000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts81" TIME_VALUE="185000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts82" TIME_VALUE="192975"/>
+        <TIME_SLOT TIME_SLOT_ID="ts83" TIME_VALUE="192975"/>
+        <TIME_SLOT TIME_SLOT_ID="ts84" TIME_VALUE="192975"/>
+        <TIME_SLOT TIME_SLOT_ID="ts85" TIME_VALUE="201032"/>
+        <TIME_SLOT TIME_SLOT_ID="ts86" TIME_VALUE="201032"/>
+        <TIME_SLOT TIME_SLOT_ID="ts87" TIME_VALUE="202327"/>
+        <TIME_SLOT TIME_SLOT_ID="ts88" TIME_VALUE="203475"/>
+        <TIME_SLOT TIME_SLOT_ID="ts89" TIME_VALUE="204768"/>
+        <TIME_SLOT TIME_SLOT_ID="ts90" TIME_VALUE="210533"/>
+        <TIME_SLOT TIME_SLOT_ID="ts91" TIME_VALUE="210798"/>
+        <TIME_SLOT TIME_SLOT_ID="ts92" TIME_VALUE="211393"/>
+        <TIME_SLOT TIME_SLOT_ID="ts93" TIME_VALUE="211426"/>
+        <TIME_SLOT TIME_SLOT_ID="ts94" TIME_VALUE="213081"/>
+        <TIME_SLOT TIME_SLOT_ID="ts95" TIME_VALUE="213590"/>
+        <TIME_SLOT TIME_SLOT_ID="ts96" TIME_VALUE="215770"/>
+        <TIME_SLOT TIME_SLOT_ID="ts97" TIME_VALUE="215871"/>
+        <TIME_SLOT TIME_SLOT_ID="ts98" TIME_VALUE="217868"/>
+        <TIME_SLOT TIME_SLOT_ID="ts99" TIME_VALUE="218770"/>
+        <TIME_SLOT TIME_SLOT_ID="ts100" TIME_VALUE="220213"/>
+        <TIME_SLOT TIME_SLOT_ID="ts101" TIME_VALUE="220704"/>
+        <TIME_SLOT TIME_SLOT_ID="ts102" TIME_VALUE="221868"/>
+        <TIME_SLOT TIME_SLOT_ID="ts103" TIME_VALUE="222060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts104" TIME_VALUE="223114"/>
+        <TIME_SLOT TIME_SLOT_ID="ts105" TIME_VALUE="223142"/>
+        <TIME_SLOT TIME_SLOT_ID="ts106" TIME_VALUE="223786"/>
+        <TIME_SLOT TIME_SLOT_ID="ts107" TIME_VALUE="224300"/>
+        <TIME_SLOT TIME_SLOT_ID="ts108" TIME_VALUE="225787"/>
+        <TIME_SLOT TIME_SLOT_ID="ts109" TIME_VALUE="226147"/>
+        <TIME_SLOT TIME_SLOT_ID="ts110" TIME_VALUE="232196"/>
+        <TIME_SLOT TIME_SLOT_ID="ts111" TIME_VALUE="233066"/>
+        <TIME_SLOT TIME_SLOT_ID="ts112" TIME_VALUE="237393"/>
+        <TIME_SLOT TIME_SLOT_ID="ts113" TIME_VALUE="237618"/>
+        <TIME_SLOT TIME_SLOT_ID="ts114" TIME_VALUE="238388"/>
+        <TIME_SLOT TIME_SLOT_ID="ts115" TIME_VALUE="238819"/>
+        <TIME_SLOT TIME_SLOT_ID="ts116" TIME_VALUE="240819"/>
+        <TIME_SLOT TIME_SLOT_ID="ts117" TIME_VALUE="241606"/>
+        <TIME_SLOT TIME_SLOT_ID="ts118" TIME_VALUE="243429"/>
+        <TIME_SLOT TIME_SLOT_ID="ts119" TIME_VALUE="243606"/>
+        <TIME_SLOT TIME_SLOT_ID="ts120" TIME_VALUE="244450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts121" TIME_VALUE="244450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts122" TIME_VALUE="247819"/>
+        <TIME_SLOT TIME_SLOT_ID="ts123" TIME_VALUE="248017"/>
+        <TIME_SLOT TIME_SLOT_ID="ts124" TIME_VALUE="248213"/>
+        <TIME_SLOT TIME_SLOT_ID="ts125" TIME_VALUE="248614"/>
+        <TIME_SLOT TIME_SLOT_ID="ts126" TIME_VALUE="257250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts127" TIME_VALUE="257250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts128" TIME_VALUE="263409"/>
+        <TIME_SLOT TIME_SLOT_ID="ts129" TIME_VALUE="263584"/>
+        <TIME_SLOT TIME_SLOT_ID="ts130" TIME_VALUE="265450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts131" TIME_VALUE="265450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts132" TIME_VALUE="268196"/>
+        <TIME_SLOT TIME_SLOT_ID="ts133" TIME_VALUE="268403"/>
+        <TIME_SLOT TIME_SLOT_ID="ts134" TIME_VALUE="279421"/>
+        <TIME_SLOT TIME_SLOT_ID="ts135" TIME_VALUE="279997"/>
+        <TIME_SLOT TIME_SLOT_ID="ts136" TIME_VALUE="280075"/>
+        <TIME_SLOT TIME_SLOT_ID="ts137" TIME_VALUE="280075"/>
+        <TIME_SLOT TIME_SLOT_ID="ts138" TIME_VALUE="285196"/>
+        <TIME_SLOT TIME_SLOT_ID="ts139" TIME_VALUE="285426"/>
+        <TIME_SLOT TIME_SLOT_ID="ts140" TIME_VALUE="287000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts141" TIME_VALUE="287000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts142" TIME_VALUE="290014"/>
+    </TIME_ORDER>
+    <TIER ANNOTATOR="Isaac Rubio Vivas" LINGUISTIC_TYPE_REF="default-lt"
+        PARTICIPANT="Kees" TIER_ID="KH">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a1"
+                TIME_SLOT_REF1="ts3" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE>↑Well I smoked for thirty years ↑cigarrettes,</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a159"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>A:::nd ↓uh::,  s:::: at some time in 2011 I ↑think, .hhh I:: ran into an add of ↑something (0.2) of ↑someone,  who did  ↓uh::, h-he wrote he did a course in het ↑hypnosis </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a160"
+                TIME_SLOT_REF1="ts7" TIME_SLOT_REF2="ts9">
+                <ANNOTATION_VALUE>↑A::nd he was offering himself as a ↑hypnotherapist (0.2)  um::: on the basis of no cure no ↑pay ((clears throat))</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a161"
+                TIME_SLOT_REF1="ts10" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE>                        [  A::nd he  ] said fa:: or he ↓wrote &gt;If you have something you wanna ↑resolve&lt;, just ↑contact me.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts19">
+                <ANNOTATION_VALUE>.hhh ↑U::m (0.6) not really (0.4) </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a163"
+                TIME_SLOT_REF1="ts18" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE>&gt;First of all&lt; it was no cure no pay so hh well. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts23" TIME_SLOT_REF2="ts25">
+                <ANNOTATION_VALUE>                                          [  heh heh  ] </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a164"
+                TIME_SLOT_REF1="ts26" TIME_SLOT_REF2="ts28">
+                <ANNOTATION_VALUE>.hhh How bad can it be?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a165"
+                TIME_SLOT_REF1="ts29" TIME_SLOT_REF2="ts31">
+                <ANNOTATION_VALUE>U-or yeah (0.6) no financial risk (0.2)</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a166"
+                TIME_SLOT_REF1="ts32" TIME_SLOT_REF2="ts33">
+                <ANNOTATION_VALUE>.hhh &gt;And I was thinking yeah what kind of resolve?&lt; and of::, &gt;first thing that immediately popped&lt; into my uh::: head was (0.2) .hhh oh quitting smoking </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a167"
+                TIME_SLOT_REF1="ts34" TIME_SLOT_REF2="ts37">
+                <ANNOTATION_VALUE>I already did several efforts, a::ll to no avail.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a28"
+                TIME_SLOT_REF1="ts39" TIME_SLOT_REF2="ts40">
+                <ANNOTATION_VALUE>four, five, six.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a30"
+                TIME_SLOT_REF1="ts45" TIME_SLOT_REF2="ts46">
+                <ANNOTATION_VALUE>And actually I: quit smoking for like (0.6) one and a half years? </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a168"
+                TIME_SLOT_REF1="ts47" TIME_SLOT_REF2="ts48">
+                <ANNOTATION_VALUE>But then yeah (0.6) .hhh I saw a cigarrette a::nd if you smoke ↑one well, you're done. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a34"
+                TIME_SLOT_REF1="ts50" TIME_SLOT_REF2="ts53">
+                <ANNOTATION_VALUE>↑[  m::hm  ]</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a35"
+                TIME_SLOT_REF1="ts58" TIME_SLOT_REF2="ts59">
+                <ANNOTATION_VALUE>[through your nose?]</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a36"
+                TIME_SLOT_REF1="ts62" TIME_SLOT_REF2="ts64">
+                <ANNOTATION_VALUE>                                                                                                                                                       [ o::h ] y-you were a pretend smoker heh heh</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a37"
+                TIME_SLOT_REF1="ts68" TIME_SLOT_REF2="ts70">
+                <ANNOTATION_VALUE>↓No, yeah.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a174"
+                TIME_SLOT_REF1="ts71" TIME_SLOT_REF2="ts72">
+                <ANNOTATION_VALUE>Then it's easy to quit (0.4) .hhh because the nicotine never gets into your bloodstream.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a39"
+                TIME_SLOT_REF1="ts75" TIME_SLOT_REF2="ts76">
+                <ANNOTATION_VALUE>But, I went u::h to this guy (0.6) here in Amsterdam,</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a175"
+                TIME_SLOT_REF1="ts77" TIME_SLOT_REF2="ts78">
+                <ANNOTATION_VALUE>First had a u-uh try out session what hypnosis really ↑is and how it ↑feels, half an hour, </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a176"
+                TIME_SLOT_REF1="ts79" TIME_SLOT_REF2="ts80">
+                <ANNOTATION_VALUE>And then I said um ok and we planned a second ↑session, also half an ↑hour (0.6)  a week ↓later, </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a177"
+                TIME_SLOT_REF1="ts81" TIME_SLOT_REF2="ts82">
+                <ANNOTATION_VALUE>And I went there and u::h afterwards I said oh, so now I'm supposed to not smoke ↓anymore, </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a178"
+                TIME_SLOT_REF1="ts83" TIME_SLOT_REF2="ts85">
+                <ANNOTATION_VALUE>But &gt;on the elevator ↑down&lt;, first thing in that I was thinking of was oh yeah noon-now uh now I can't smoke a cigarrette huh?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a54"
+                TIME_SLOT_REF1="ts87" TIME_SLOT_REF2="ts88">
+                <ANNOTATION_VALUE>Yeah, so</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a55"
+                TIME_SLOT_REF1="ts89" TIME_SLOT_REF2="ts90">
+                <ANNOTATION_VALUE> But, as I smoked the first cigarrete, the smoke tasted aw:::ful.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a56"
+                TIME_SLOT_REF1="ts93" TIME_SLOT_REF2="ts94">
+                <ANNOTATION_VALUE>&gt; I couldn't even finish it&lt;.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a59"
+                TIME_SLOT_REF1="ts97" TIME_SLOT_REF2="ts98">
+                <ANNOTATION_VALUE> U::h filter cigarrettes.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a61"
+                TIME_SLOT_REF1="ts101" TIME_SLOT_REF2="ts102">
+                <ANNOTATION_VALUE>Uh, Marlboro.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a140"
+                TIME_SLOT_REF1="ts105" TIME_SLOT_REF2="ts107">
+                <ANNOTATION_VALUE>heh heh               </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a62"
+                TIME_SLOT_REF1="ts109" TIME_SLOT_REF2="ts110">
+                <ANNOTATION_VALUE>=↑­­­­No ↑no, the strongest ones are Gauloises, the french ones, ↑really (1.0) they're heavy.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a76"
+                TIME_SLOT_REF1="ts113" TIME_SLOT_REF2="ts114">
+                <ANNOTATION_VALUE>Yeah well.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a77"
+                TIME_SLOT_REF1="ts116" TIME_SLOT_REF2="ts118">
+                <ANNOTATION_VALUE>I don't even think it's sold here, yeah.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a79"
+                TIME_SLOT_REF1="ts122" TIME_SLOT_REF2="ts125">
+                <ANNOTATION_VALUE>Yeah</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a83"
+                TIME_SLOT_REF1="ts129" TIME_SLOT_REF2="ts130">
+                <ANNOTATION_VALUE> O::h. (1.6) </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a183"
+                TIME_SLOT_REF1="ts131" TIME_SLOT_REF2="ts132">
+                <ANNOTATION_VALUE>I never saw that here on the shop.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a94"
+                TIME_SLOT_REF1="ts134" TIME_SLOT_REF2="ts136">
+                <ANNOTATION_VALUE>[Yeah well] </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a181"
+                TIME_SLOT_REF1="ts137" TIME_SLOT_REF2="ts138">
+                <ANNOTATION_VALUE>How old do you think I am? heh heh</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Isaac Rubio Vivas" LINGUISTIC_TYPE_REF="default-lt"
+        PARTICIPANT="Isaac" TIER_ID="IR">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a9"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts2">
+                <ANNOTATION_VALUE>.hhh Okay ↓so::: (0.2) let's talk about ↓your:: (0.3) how you quit smoking.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts8" TIME_SLOT_REF2="ts11">
+                <ANNOTATION_VALUE>                        [Which is::]</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts14">
+                <ANNOTATION_VALUE>But that sounds a little (0.8) suspicious, no?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a162"
+                TIME_SLOT_REF1="ts15" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE>Like didn't you have second thoughts?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE>$A(h)nything you can get for [free, right?]$</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a29"
+                TIME_SLOT_REF1="ts36" TIME_SLOT_REF2="ts38">
+                <ANNOTATION_VALUE>Heh heh h(h)ow many times you've tried to quit ↓smoking.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a31"
+                TIME_SLOT_REF1="ts41" TIME_SLOT_REF2="ts43">
+                <ANNOTATION_VALUE>heh heh</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a42"
+                TIME_SLOT_REF1="ts49" TIME_SLOT_REF2="ts51">
+                <ANNOTATION_VALUE>I think I only had a brief period of smoking when I was in my ↑twenties</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a169"
+                TIME_SLOT_REF1="ts52" TIME_SLOT_REF2="ts54">
+                <ANNOTATION_VALUE> [I thought I] looked ↓cool heh heh  </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a170"
+                TIME_SLOT_REF1="ts55" TIME_SLOT_REF2="ts56">
+                <ANNOTATION_VALUE>Bu::t I was never really (0.4) able to-to smoke, right? </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a171"
+                TIME_SLOT_REF1="ts57" TIME_SLOT_REF2="ts60">
+                <ANNOTATION_VALUE>[    Like I-I just        ] (0,2) yeah like I put the thing in between my lips and I pretended I was ↑smoking, </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a172"
+                TIME_SLOT_REF1="ts61" TIME_SLOT_REF2="ts63">
+                <ANNOTATION_VALUE>But I never really managed to, you know, b(h)reathe the smoke through your nostrils like like people do [bu::t]</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a46"
+                TIME_SLOT_REF1="ts65" TIME_SLOT_REF2="ts66">
+                <ANNOTATION_VALUE>Well I smelled like cigarrettes, right? </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a173"
+                TIME_SLOT_REF1="ts67" TIME_SLOT_REF2="ts69">
+                <ANNOTATION_VALUE>And (0.4) yeah i-it wasn't I cannot even say that I:: had to quit the habit because &gt;I never really developed it&lt;. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a47"
+                TIME_SLOT_REF1="ts73" TIME_SLOT_REF2="ts74">
+                <ANNOTATION_VALUE>Yeah, lucky ↑me heh heh </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a57"
+                TIME_SLOT_REF1="ts91" TIME_SLOT_REF2="ts92">
+                <ANNOTATION_VALUE>Really?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a58"
+                TIME_SLOT_REF1="ts95" TIME_SLOT_REF2="ts96">
+                <ANNOTATION_VALUE>What kind of cigarrettes did you ↓smoke?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a60"
+                TIME_SLOT_REF1="ts99" TIME_SLOT_REF2="ts100">
+                <ANNOTATION_VALUE>Any particular brand?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a63"
+                TIME_SLOT_REF1="ts103" TIME_SLOT_REF2="ts104">
+                <ANNOTATION_VALUE>((puke sound)) </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a141"
+                TIME_SLOT_REF1="ts106" TIME_SLOT_REF2="ts108">
+                <ANNOTATION_VALUE>Those were the strongest ones, I:::=</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a66"
+                TIME_SLOT_REF1="ts111" TIME_SLOT_REF2="ts112">
+                <ANNOTATION_VALUE>Well I remember I used to-to like u::h Lucky Strike.  </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a78"
+                TIME_SLOT_REF1="ts115" TIME_SLOT_REF2="ts117">
+                <ANNOTATION_VALUE>&gt;That's an American brand&lt; I don't think you have that, here.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a80"
+                TIME_SLOT_REF1="ts119" TIME_SLOT_REF2="ts120">
+                <ANNOTATION_VALUE>&gt;↓Yeah ↓yeah&lt;</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a179"
+                TIME_SLOT_REF1="ts121" TIME_SLOT_REF2="ts123">
+                <ANNOTATION_VALUE>It's probably a-an American thing anyway. hh</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a82"
+                TIME_SLOT_REF1="ts124" TIME_SLOT_REF2="ts126">
+                <ANNOTATION_VALUE>[But um] (0.4)  They were kind of u:::h (0.4) the first to introduce like the the &gt;flavored cigarrettes you know? </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a180"
+                TIME_SLOT_REF1="ts127" TIME_SLOT_REF2="ts128">
+                <ANNOTATION_VALUE>The ones that you::&lt; (0.4) could breaK the ↑filter and change to a specific flavor?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a91"
+                TIME_SLOT_REF1="ts133" TIME_SLOT_REF2="ts135">
+                <ANNOTATION_VALUE>Yeah yeah th-that was &gt;you know&lt; back when Jesus walked the earth way before $w(h)ay before$ um Whatsapp and way before electronic cigarrettes like [uh::] </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a97"
+                TIME_SLOT_REF1="ts139" TIME_SLOT_REF2="ts140">
+                <ANNOTATION_VALUE>Oh well (0.8) </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a182"
+                TIME_SLOT_REF1="ts141" TIME_SLOT_REF2="ts142">
+                <ANNOTATION_VALUE>I think we sum together quite a bunch of years now heh heh</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Aysha Hermans"
+        LINGUISTIC_TYPE_REF="DialogueActs_types" PARENT_REF="KH"
+        PARTICIPANT="Kees" TIER_ID="DialogueAct_KH">
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a185" ANNOTATION_REF="a1">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a186" ANNOTATION_REF="a159">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a188" ANNOTATION_REF="a160">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a189" ANNOTATION_REF="a161">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a190" ANNOTATION_REF="a17">
+                <ANNOTATION_VALUE>ANSWER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a191" ANNOTATION_REF="a163">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a192" ANNOTATION_REF="a20">
+                <ANNOTATION_VALUE>OTHER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a193" ANNOTATION_REF="a164">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a194" ANNOTATION_REF="a165">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a195" ANNOTATION_REF="a166">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a196" ANNOTATION_REF="a167">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a197" ANNOTATION_REF="a28">
+                <ANNOTATION_VALUE>ANSWER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a198" ANNOTATION_REF="a30">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a199" ANNOTATION_REF="a168">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a200" ANNOTATION_REF="a34">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a201" ANNOTATION_REF="a35">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a202" ANNOTATION_REF="a36">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a203" ANNOTATION_REF="a37">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a204" ANNOTATION_REF="a174">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a205" ANNOTATION_REF="a39">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a206" ANNOTATION_REF="a175">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a207" ANNOTATION_REF="a176">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a208" ANNOTATION_REF="a177">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a209" ANNOTATION_REF="a178">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a210" ANNOTATION_REF="a54">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a211" ANNOTATION_REF="a55">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a56">
+                <ANNOTATION_VALUE>EXPRESSIVE</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a231" ANNOTATION_REF="a59">
+                <ANNOTATION_VALUE>ANSWER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a232" ANNOTATION_REF="a61">
+                <ANNOTATION_VALUE>ANSWER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a233" ANNOTATION_REF="a140">
+                <ANNOTATION_VALUE>OTHER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a239" ANNOTATION_REF="a62">
+                <ANNOTATION_VALUE>CLARIFICATION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a240" ANNOTATION_REF="a76">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a241" ANNOTATION_REF="a77">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a246" ANNOTATION_REF="a79">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a248" ANNOTATION_REF="a83">
+                <ANNOTATION_VALUE>EXPRESSIVE</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a183">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a251" ANNOTATION_REF="a94">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a181">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Aysha Hermans"
+        LINGUISTIC_TYPE_REF="DialogueActs_types" PARENT_REF="IR"
+        PARTICIPANT="Isaac" TIER_ID="DialogueAct_IR">
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a187" ANNOTATION_REF="a9">
+                <ANNOTATION_VALUE>DIRECTIVE</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a13">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a213" ANNOTATION_REF="a15">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a214" ANNOTATION_REF="a162">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a215" ANNOTATION_REF="a22">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a216" ANNOTATION_REF="a29">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a217" ANNOTATION_REF="a31">
+                <ANNOTATION_VALUE>OTHER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a42">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a219" ANNOTATION_REF="a169">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a220" ANNOTATION_REF="a170">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a221" ANNOTATION_REF="a171">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a222" ANNOTATION_REF="a172">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a223" ANNOTATION_REF="a46">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a224" ANNOTATION_REF="a173">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a225" ANNOTATION_REF="a47">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a234" ANNOTATION_REF="a57">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a235" ANNOTATION_REF="a58">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a60">
+                <ANNOTATION_VALUE>QUESTION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a237" ANNOTATION_REF="a63">
+                <ANNOTATION_VALUE>OTHER</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a238" ANNOTATION_REF="a141">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a242" ANNOTATION_REF="a66">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a243" ANNOTATION_REF="a78">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a244" ANNOTATION_REF="a80">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a245" ANNOTATION_REF="a179">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a247" ANNOTATION_REF="a82">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a249" ANNOTATION_REF="a180">
+                <ANNOTATION_VALUE>CLARIFICATION</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a253" ANNOTATION_REF="a91">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a254" ANNOTATION_REF="a97">
+                <ANNOTATION_VALUE>ACKNOWLEDGEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a255" ANNOTATION_REF="a182">
+                <ANNOTATION_VALUE>STATEMENT</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="default-lt" TIER_ID="Comments">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a226"
+                TIME_SLOT_REF1="ts22" TIME_SLOT_REF2="ts27">
+                <ANNOTATION_VALUE>laughter</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a227"
+                TIME_SLOT_REF1="ts30" TIME_SLOT_REF2="ts35">
+                <ANNOTATION_VALUE>hypophora (asked the question and then immediately answered it himself)</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a228"
+                TIME_SLOT_REF1="ts42" TIME_SLOT_REF2="ts44">
+                <ANNOTATION_VALUE>laughter</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a229"
+                TIME_SLOT_REF1="ts84" TIME_SLOT_REF2="ts86">
+                <ANNOTATION_VALUE>statement and question</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="default-lt" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONSTRAINTS="Symbolic_Association"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="DialogueActs_types" TIME_ALIGNABLE="false"/>
+    <LANGUAGE LANG_DEF="http://cdb.iso.org/lg/CDB-00130975-001"
+        LANG_ID="und" LANG_LABEL="undetermined (und)"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+    <CONTROLLED_VOCABULARY CV_ID="Jefferson_Symbols">
+        <DESCRIPTION LANG_REF="und">Characters from the Jefferson transcription notation</DESCRIPTION>
+        <CV_ENTRY_ML CVE_ID="cveid_3a3cad30-86e4-4036-98e6-ad2f842a4c4f">
+            <CVE_VALUE
+                DESCRIPTION="Precedes word_high pitch (rising intonation)" LANG_REF="und">↑</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_97df0bc5-0bd3-49a3-ad22-90de9ac0f765">
+            <CVE_VALUE
+                DESCRIPTION="Precedes word_emphasis to specific features" LANG_REF="und">→</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_eabdad7c-8a6c-402d-8063-b07edf4fcad4">
+            <CVE_VALUE
+                DESCRIPTION="Precedes word_low pitch (falling intonation)" LANG_REF="und">↓</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+</ANNOTATION_DOCUMENT>
