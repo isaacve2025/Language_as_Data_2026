@@ -1,0 +1,816 @@
+001 IR               .hhh Okay ↓so::: (0.2) let's talk about ↓your:: (0.3) how you quit smoking.
+                     00:00:00.716 - 00:00:07.983
+
+002 DialogueAct_IR   DIRECTIVE
+                     00:00:00.716 - 00:00:07.983
+
+003 AnnIR_IR_span    
+                     00:00:00.716 - 00:00:07.983
+
+004 AnnIR_IR_tag     NONE
+                     00:00:00.716 - 00:00:07.983
+
+005 KH               →↑Well I smoked for thirty years ↑cigarrettes,
+                     00:00:09.393 - 00:00:12.525
+
+006 DialogueAct_KH   STATEMENT
+                     00:00:09.393 - 00:00:12.525
+
+007 AnnIR_KH_span    for thirty years cigarettes
+                     00:00:09.393 - 00:00:12.525
+
+008 AnnIR_KH_tag     SYN_ORDER[NL]
+                     00:00:09.393 - 00:00:12.525
+
+009 KH               → A:::nd ↓uh::,  s:::: at some time in 2011 I ↑think, .hhh I:: ran into an ad of ↑something (0.2) of ↑someone,  who did  ↓uh::, h-he wrote he did a course in het ↑hypnosis 
+                     00:00:12.525 - 00:00:29.550
+
+010 AnnIR_KH_span    an ad [of] something
+                     00:00:12.525 - 00:00:21.037
+
+011 AnnIR_KH_tag     PREP_TRANS[NL]
+                     00:00:12.525 - 00:00:21.037
+
+012 DialogueAct_KH   STATEMENT
+                     00:00:12.525 - 00:00:29.550
+
+013 AnnIR_KH_span    in [het] hypnosis
+                     00:00:21.037 - 00:00:29.550
+
+014 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:00:21.037 - 00:00:29.550
+
+015 KH               →↑A::nd he was offering himself as a ↑hypnotherapist (0.2)  um::: on the basis of no cure no ↑pay ((clears throat))
+                     00:00:29.550 - 00:00:42.375
+
+016 AnnIR_KH_span    offering himself 
+                     00:00:29.550 - 00:00:35.962
+
+017 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:00:29.550 - 00:00:35.962
+
+018 DialogueAct_KH   STATEMENT
+                     00:00:29.550 - 00:00:42.375
+
+019 AnnIR_KH_span    no cure, no pay
+                     00:00:35.962 - 00:00:42.375
+
+020 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:00:35.962 - 00:00:42.375
+
+021 IR                                       [Which is::]
+                     00:00:42.360 - 00:00:43.442
+
+022 DialogueAct_IR   OTHER
+                     00:00:42.360 - 00:00:43.442
+
+023 KH                                    [  A::nd he  ] said fa:: or he ↓wrote >If you have something you wanna ↑resolve<, just ↑contact me.
+                     00:00:42.400 - 00:00:50.544
+
+024 DialogueAct_KH   STATEMENT
+                     00:00:42.400 - 00:00:50.544
+
+025 AnnIR_KH_span    
+                     00:00:42.400 - 00:00:50.544
+
+026 AnnIR_KH_tag     NONE
+                     00:00:42.400 - 00:00:50.544
+
+027 IR               →But that sounds a little (0.8) suspicious, no?
+                     00:00:51.737 - 00:00:55.050
+
+028 DialogueAct_IR   QUESTION
+                     00:00:51.737 - 00:00:55.050
+
+029 AnnIR_IR_span    suspicious, no?
+                     00:00:51.737 - 00:00:55.050
+
+030 AnnIR_IR_tag     PRAG_CF[SP]
+                     00:00:51.737 - 00:00:55.050
+
+031 IR               Like didn't you have second thoughts?
+                     00:00:55.050 - 00:00:57.360
+
+032 DialogueAct_IR   QUESTION
+                     00:00:55.050 - 00:00:57.360
+
+033 AnnIR_IR_span    
+                     00:00:55.050 - 00:00:57.360
+
+034 AnnIR_IR_tag     NONE
+                     00:00:55.050 - 00:00:57.360
+
+035 KH               .hhh ↑U::m (0.6) not really (0.4) 
+                     00:00:58.245 - 00:01:02.550
+
+036 DialogueAct_KH   ANSWER
+                     00:00:58.245 - 00:01:02.550
+
+037 AnnIR_KH_span    
+                     00:00:58.245 - 00:01:02.550
+
+038 AnnIR_KH_tag     NONE
+                     00:00:58.245 - 00:01:02.550
+
+039 KH               →>First of all< it was no cure no pay so hh well. 
+                     00:01:02.550 - 00:01:06.409
+
+040 DialogueAct_KH   STATEMENT
+                     00:01:02.550 - 00:01:06.409
+
+041 AnnIR_KH_span    no cure, no pay
+                     00:01:02.550 - 00:01:06.409
+
+042 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:01:02.550 - 00:01:06.409
+
+043 IR               $A(h)nything you can get for [free, right?]$
+                     00:01:06.597 - 00:01:09.060
+
+044 DialogueAct_IR   QUESTION
+                     00:01:06.597 - 00:01:09.060
+
+045 AnnIR_IR_span    
+                     00:01:06.597 - 00:01:09.060
+
+046 AnnIR_IR_tag     NONE
+                     00:01:06.597 - 00:01:09.060
+
+047 KH                                                         [  heh heh  ] 
+                     00:01:07.983 - 00:01:10.500
+
+048 DialogueAct_KH   OTHER
+                     00:01:07.983 - 00:01:10.500
+
+049 AnnIR_KH_span    
+                     00:01:07.983 - 00:01:10.500
+
+050 AnnIR_KH_tag     NONE
+                     00:01:07.983 - 00:01:10.500
+
+051 KH               .hhh How bad can it be?
+                     00:01:10.500 - 00:01:13.000
+
+052 DialogueAct_KH   QUESTION
+                     00:01:10.500 - 00:01:13.000
+
+053 AnnIR_KH_span    
+                     00:01:10.500 - 00:01:13.000
+
+054 AnnIR_KH_tag     NONE
+                     00:01:10.500 - 00:01:13.000
+
+055 KH               U-or yeah (0.6) no financial risk (0.2)
+                     00:01:13.000 - 00:01:16.550
+
+056 DialogueAct_KH   STATEMENT
+                     00:01:13.000 - 00:01:16.550
+
+057 AnnIR_KH_span    
+                     00:01:13.000 - 00:01:16.550
+
+058 AnnIR_KH_tag     NONE
+                     00:01:13.000 - 00:01:16.550
+
+059 KH               →.hhh >And I was thinking yeah what kind of resolve?< and of::, >first thing that immediately popped< into my uh::: head was (0.2) .hhh oh quitting smoking  
+                     00:01:16.550 - 00:01:25.000
+
+060 DialogueAct_KH   STATEMENT
+                     00:01:16.550 - 00:01:25.000
+
+061 AnnIR_KH_span    what kind of resolve?
+                     00:01:16.550 - 00:01:25.000
+
+062 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:01:16.550 - 00:01:25.000
+
+063 KH               →I already did several efforts, a::ll to no avail.
+                     00:01:25.000 - 00:01:31.037
+
+064 DialogueAct_KH   STATEMENT
+                     00:01:25.000 - 00:01:31.037
+
+065 AnnIR_KH_span    did several efforts
+                     00:01:25.000 - 00:01:31.037
+
+066 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:01:25.000 - 00:01:31.037
+
+067 IR               →Heh heh h(h)ow many times you've tried to quit ↓smoking.
+                     00:01:30.305 - 00:01:33.229
+
+068 DialogueAct_IR   QUESTION
+                     00:01:30.305 - 00:01:33.229
+
+069 AnnIR_IR_span    you've tried
+                     00:01:30.305 - 00:01:33.229
+
+070 AnnIR_IR_tag     SYN_ORDER[SP]
+                     00:01:30.305 - 00:01:33.229
+
+071 KH               four, five, six.
+                     00:01:33.393 - 00:01:34.934
+
+072 DialogueAct_KH   ANSWER
+                     00:01:33.393 - 00:01:34.934
+
+073 AnnIR_KH_span    
+                     00:01:33.393 - 00:01:34.934
+
+074 AnnIR_KH_tag     NONE
+                     00:01:33.393 - 00:01:34.934
+
+075 IR               heh heh
+                     00:01:35.214 - 00:01:36.603
+
+076 DialogueAct_IR   OTHER
+                     00:01:35.214 - 00:01:36.603
+
+077 AnnIR_IR_span    
+                     00:01:35.214 - 00:01:36.603
+
+078 AnnIR_IR_tag     NONE
+                     00:01:35.214 - 00:01:36.603
+
+079 KH               And actually I: quit smoking for like (0.6) one and a half years? 
+                     00:01:38.606 - 00:01:43.900
+
+080 DialogueAct_KH   STATEMENT
+                     00:01:38.606 - 00:01:43.900
+
+081 AnnIR_KH_span    
+                     00:01:38.606 - 00:01:43.900
+
+082 AnnIR_KH_tag     NONE
+                     00:01:38.606 - 00:01:43.900
+
+083 KH               But then yeah (0.6) .hhh I saw a cigarrette a::nd if you smoke ↑one well, you're done. 
+                     00:01:43.900 - 00:01:51.786
+
+084 DialogueAct_KH   STATEMENT
+                     00:01:43.900 - 00:01:51.786
+
+085 AnnIR_KH_span    
+                     00:01:43.900 - 00:01:51.786
+
+086 AnnIR_KH_tag     NONE
+                     00:01:43.900 - 00:01:51.786
+
+087 IR               I think I only had a brief period of smoking when I was in my ↑twenties
+                     00:01:52.655 - 00:01:57.025
+
+088 DialogueAct_IR   STATEMENT
+                     00:01:52.655 - 00:01:57.025
+
+089 AnnIR_IR_span    
+                     00:01:52.655 - 00:01:57.025
+
+090 AnnIR_IR_tag     NONE
+                     00:01:52.655 - 00:01:57.025
+
+091 KH               ↑[  m::hm  ]
+                     00:01:57.016 - 00:01:57.786
+
+092 DialogueAct_KH   ACKNOWLEDGEMENT
+                     00:01:57.016 - 00:01:57.786
+
+093 AnnIR_KH_span    
+                     00:01:57.016 - 00:01:57.786
+
+094 AnnIR_KH_tag     NONE
+                     00:01:57.016 - 00:01:57.786
+
+095 IR                [I thought I] looked ↓cool heh heh  
+                     00:01:57.025 - 00:02:00.025
+
+096 DialogueAct_IR   STATEMENT
+                     00:01:57.025 - 00:02:00.025
+
+097 AnnIR_IR_span    
+                     00:01:57.025 - 00:02:00.025
+
+098 AnnIR_IR_tag     NONE
+                     00:01:57.025 - 00:02:00.025
+
+099 IR               →Bu::t I was never really (0.4) able to-to smoke, right? 
+                     00:02:00.025 - 00:02:04.475
+
+100 DialogueAct_IR   STATEMENT
+                     00:02:00.025 - 00:02:04.475
+
+101 AnnIR_IR_span    
+                     00:02:00.025 - 00:02:04.475
+
+102 AnnIR_IR_tag     NONE
+                     00:02:00.025 - 00:02:04.475
+
+103 IR               →[    Like I-I just        ] (0,2) yeah like I put the thing in between my lips and I pretended I was ↑smoking, 
+                     00:02:04.475 - 00:02:10.450
+
+104 DialogueAct_IR   STATEMENT
+                     00:02:04.475 - 00:02:10.450
+
+105 AnnIR_IR_span    in between my lips
+                     00:02:04.475 - 00:02:10.450
+
+106 AnnIR_IR_tag     PREP_TRANS[SP]
+                     00:02:04.475 - 00:02:10.450
+
+107 KH                [through your nose?]
+                     00:02:05.085 - 00:02:06.305
+
+108 DialogueAct_KH   QUESTION
+                     00:02:05.085 - 00:02:06.305
+
+109 AnnIR_KH_span    
+                     00:02:05.085 - 00:02:06.305
+
+110 AnnIR_KH_tag     NONE
+                     00:02:05.085 - 00:02:06.305
+
+111 IR               →But I never really managed to, you know, b(h)reathe the smoke through your nostrils like like people do [bu::t]
+                     00:02:10.475 - 00:02:18.360
+
+112 DialogueAct_IR   STATEMENT
+                     00:02:10.475 - 00:02:18.360
+
+113 AnnIR_IR_span    breathe the smoke through your nostrils
+                     00:02:10.475 - 00:02:18.360
+
+114 AnnIR_IR_tag     NONE
+                     00:02:10.475 - 00:02:18.360
+
+115 KH                                                                                                                                                                      [ o::h ] y-you were a pretend smoker heh heh
+                     00:02:17.180 - 00:02:21.501
+
+116 DialogueAct_KH   STATEMENT
+                     00:02:17.180 - 00:02:21.501
+
+117 AnnIR_KH_span    
+                     00:02:17.180 - 00:02:21.501
+
+118 AnnIR_KH_tag     NONE
+                     00:02:17.180 - 00:02:21.501
+
+119 IR               →Well I smelled like cigarrettes, right? 
+                     00:02:22.319 - 00:02:24.475
+
+120 DialogueAct_IR   QUESTION
+                     00:02:22.319 - 00:02:24.475
+
+121 AnnIR_IR_span    right?
+                     00:02:22.319 - 00:02:24.475
+
+122 AnnIR_IR_tag     PRAG_CF[SP]
+                     00:02:22.319 - 00:02:24.475
+
+123 IR               →And (0.4) yeah i-it wasn't I cannot even say that I:: had to quit the habit because >I never really developed it<. 
+                     00:02:24.475 - 00:02:32.557
+
+124 DialogueAct_IR   STATEMENT
+                     00:02:24.475 - 00:02:32.557
+
+125 AnnIR_IR_span    I cannot even say
+                     00:02:24.475 - 00:02:32.557
+
+126 AnnIR_IR_tag     LEX_CALQUE[SP]
+                     00:02:24.475 - 00:02:32.557
+
+127 KH               ↓No, yeah.
+                     00:02:32.016 - 00:02:33.000
+
+128 DialogueAct_KH   ACKNOWLEDGEMENT
+                     00:02:32.016 - 00:02:33.000
+
+129 AnnIR_KH_span    
+                     00:02:32.016 - 00:02:33.000
+
+130 AnnIR_KH_tag     NONE
+                     00:02:32.016 - 00:02:33.000
+
+131 KH               Then it's easy to quit (0.4) .hhh because the nicotine never gets into your bloodstream.
+                     00:02:33.000 - 00:02:38.803
+
+132 DialogueAct_KH   STATEMENT
+                     00:02:33.000 - 00:02:38.803
+
+133 AnnIR_KH_span    
+                     00:02:33.000 - 00:02:38.803
+
+134 AnnIR_KH_tag     NONE
+                     00:02:33.000 - 00:02:38.803
+
+135 IR               Yeah, lucky ↑me heh heh 
+                     00:02:39.016 - 00:02:42.060
+
+136 DialogueAct_IR   ACKNOWLEDGEMENT
+                     00:02:39.016 - 00:02:42.060
+
+137 AnnIR_IR_span    
+                     00:02:39.016 - 00:02:42.060
+
+138 AnnIR_IR_tag     NONE
+                     00:02:39.016 - 00:02:42.060
+
+139 KH               But, I went u::h to this guy (0.6) here in Amsterdam,
+                     00:02:43.409 - 00:02:48.525
+
+140 DialogueAct_KH   STATEMENT
+                     00:02:43.409 - 00:02:48.525
+
+141 AnnIR_KH_span    
+                     00:02:43.409 - 00:02:48.525
+
+142 AnnIR_KH_tag     NONE
+                     00:02:43.409 - 00:02:48.525
+
+143 KH               →First had a u-uh try out session what hypnosis really ↑is and how it ↑feels, half an hour, 
+                     00:02:48.525 - 00:02:57.000
+
+144 AnnIR_KH_span    what hypnosis
+                     00:02:48.525 - 00:02:52.762
+
+145 AnnIR_KH_tag     SYN_ORDER[NL]
+                     00:02:48.525 - 00:02:52.762
+
+146 DialogueAct_KH   STATEMENT
+                     00:02:48.525 - 00:02:57.000
+
+147 AnnIR_KH_span    half an hour
+                     00:02:52.762 - 00:02:57.000
+
+148 AnnIR_KH_tag     SYN_ORDER[NL]
+                     00:02:52.762 - 00:02:57.000
+
+149 KH               →And then I said um ok and we planned a second ↑session, also half an ↑hour (0.6)  a week ↓later, 
+                     00:02:57.000 - 00:03:05.000
+
+150 DialogueAct_KH   STATEMENT
+                     00:02:57.000 - 00:03:05.000
+
+151 AnnIR_KH_span    also half an hour, a week later
+                     00:02:57.000 - 00:03:05.000
+
+152 AnnIR_KH_tag     SYN_ORDER[NL]
+                     00:02:57.000 - 00:03:05.000
+
+153 KH               →And I went there and u::h afterwards I said oh, so now I'm supposed to not smoke ↓anymore, 
+                     00:03:05.000 - 00:03:12.975
+
+154 DialogueAct_KH   STATEMENT
+                     00:03:05.000 - 00:03:12.975
+
+155 AnnIR_KH_span    to not smoke
+                     00:03:05.000 - 00:03:12.975
+
+156 AnnIR_KH_tag     LEX_CALQUE[NL]
+                     00:03:05.000 - 00:03:12.975
+
+157 KH               →But >on the elevator ↑down<, first thing in that I was thinking of was oh yeah noon-now uh now I can't smoke a cigarrette huh?
+                     00:03:12.975 - 00:03:21.032
+
+158 DialogueAct_KH   STATEMENT
+                     00:03:12.975 - 00:03:21.032
+
+159 AnnIR_KH_span    in that I was thinking
+                     00:03:12.975 - 00:03:21.032
+
+160 AnnIR_KH_tag     PREP_TRANS[NL]
+                     00:03:12.975 - 00:03:21.032
+
+161 KH               Yeah, so
+                     00:03:22.327 - 00:03:23.475
+
+162 DialogueAct_KH   ACKNOWLEDGEMENT
+                     00:03:22.327 - 00:03:23.475
+
+163 AnnIR_KH_span    
+                     00:03:22.327 - 00:03:23.475
+
+164 AnnIR_KH_tag     NONE
+                     00:03:22.327 - 00:03:23.475
+
+165 KH               → But, as I smoked the first cigarrete, the smoke tasted aw:::ful.
+                     00:03:24.768 - 00:03:30.533
+
+166 DialogueAct_KH   STATEMENT
+                     00:03:24.768 - 00:03:30.533
+
+167 AnnIR_KH_span    
+                     00:03:24.768 - 00:03:30.533
+
+168 AnnIR_KH_tag     NONE
+                     00:03:24.768 - 00:03:30.533
+
+169 IR               →Really?
+                     00:03:30.798 - 00:03:31.393
+
+170 DialogueAct_IR   QUESTION
+                     00:03:30.798 - 00:03:31.393
+
+171 AnnIR_IR_span    
+                     00:03:30.798 - 00:03:31.393
+
+172 AnnIR_IR_tag     PRAG_CF[SP]
+                     00:03:30.798 - 00:03:31.393
+
+173 KH               > I couldn't even finish it<.
+                     00:03:31.426 - 00:03:33.081
+
+174 DialogueAct_KH   ANSWER
+                     00:03:31.426 - 00:03:33.081
+
+175 AnnIR_KH_span    
+                     00:03:31.426 - 00:03:33.081
+
+176 AnnIR_KH_tag     NONE
+                     00:03:31.426 - 00:03:33.081
+
+177 IR               What kind of cigarrettes did you ↓smoke?
+                     00:03:33.590 - 00:03:35.770
+
+178 DialogueAct_IR   QUESTION
+                     00:03:33.590 - 00:03:35.770
+
+179 AnnIR_IR_span    
+                     00:03:33.590 - 00:03:35.770
+
+180 AnnIR_IR_tag     NONE
+                     00:03:33.590 - 00:03:35.770
+
+181 KH                U::h filter cigarrettes.
+                     00:03:35.871 - 00:03:37.868
+
+182 DialogueAct_KH   ANSWER
+                     00:03:35.871 - 00:03:37.868
+
+183 AnnIR_KH_span    
+                     00:03:35.871 - 00:03:37.868
+
+184 AnnIR_KH_tag     NONE
+                     00:03:35.871 - 00:03:37.868
+
+185 IR               Any particular brand?
+                     00:03:38.770 - 00:03:40.213
+
+186 DialogueAct_IR   QUESTION
+                     00:03:38.770 - 00:03:40.213
+
+187 AnnIR_IR_span    
+                     00:03:38.770 - 00:03:40.213
+
+188 AnnIR_IR_tag     NONE
+                     00:03:38.770 - 00:03:40.213
+
+189 KH               Uh, Marlboro.
+                     00:03:40.704 - 00:03:41.868
+
+190 DialogueAct_KH   ANSWER
+                     00:03:40.704 - 00:03:41.868
+
+191 AnnIR_KH_span    
+                     00:03:40.704 - 00:03:41.868
+
+192 AnnIR_KH_tag     NONE
+                     00:03:40.704 - 00:03:41.868
+
+193 IR               ((puke sound)) 
+                     00:03:42.060 - 00:03:43.114
+
+194 DialogueAct_IR   EXPRESSIVE
+                     00:03:42.060 - 00:03:43.114
+
+195 AnnIR_IR_span    
+                     00:03:42.060 - 00:03:43.114
+
+196 AnnIR_IR_tag     NONE
+                     00:03:42.060 - 00:03:43.114
+
+197 KH               heh heh               
+                     00:03:43.142 - 00:03:44.300
+
+198 DialogueAct_KH   OTHER
+                     00:03:43.142 - 00:03:44.300
+
+199 AnnIR_KH_span    
+                     00:03:43.142 - 00:03:44.300
+
+200 AnnIR_KH_tag     NONE
+                     00:03:43.142 - 00:03:44.300
+
+201 IR               →Those were the strongest ones, I:::=
+                     00:03:43.786 - 00:03:45.787
+
+202 DialogueAct_IR   STATEMENT
+                     00:03:43.786 - 00:03:45.787
+
+203 AnnIR_IR_span    
+                     00:03:43.786 - 00:03:45.787
+
+204 AnnIR_IR_tag     NONE
+                     00:03:43.786 - 00:03:45.787
+
+205 KH               =↑­­­­No ↑no, the strongest ones are Gauloises, the french ones, ↑really (1.0) they're heavy.
+                     00:03:46.147 - 00:03:52.196
+
+206 DialogueAct_KH   STATEMENT
+                     00:03:46.147 - 00:03:52.196
+
+207 AnnIR_KH_span    
+                     00:03:46.147 - 00:03:52.196
+
+208 AnnIR_KH_tag     NONE
+                     00:03:46.147 - 00:03:52.196
+
+209 IR               Well I remember I used to-to like u::h Lucky Strike.  
+                     00:03:53.066 - 00:03:57.393
+
+210 DialogueAct_IR   STATEMENT
+                     00:03:53.066 - 00:03:57.393
+
+211 AnnIR_IR_span    
+                     00:03:53.066 - 00:03:57.393
+
+212 AnnIR_IR_tag     NONE
+                     00:03:53.066 - 00:03:57.393
+
+213 KH               Yeah well.
+                     00:03:57.618 - 00:03:58.388
+
+214 DialogueAct_KH   ACKNOWLEDGEMENT
+                     00:03:57.618 - 00:03:58.388
+
+215 AnnIR_KH_span    
+                     00:03:57.618 - 00:03:58.388
+
+216 AnnIR_KH_tag     NONE
+                     00:03:57.618 - 00:03:58.388
+
+217 IR               >That's an American brand< I don't think you have that, here.
+                     00:03:58.819 - 00:04:01.606
+
+218 DialogueAct_IR   STATEMENT
+                     00:03:58.819 - 00:04:01.606
+
+219 AnnIR_IR_span    
+                     00:03:58.819 - 00:04:01.606
+
+220 AnnIR_IR_tag     NONE
+                     00:03:58.819 - 00:04:01.606
+
+221 KH               →I don't even think it's sold here, yeah.
+                     00:04:00.819 - 00:04:03.429
+
+222 DialogueAct_KH   STATEMENT
+                     00:04:00.819 - 00:04:03.429
+
+223 AnnIR_KH_span    
+                     00:04:00.819 - 00:04:03.429
+
+224 AnnIR_KH_tag     NONE
+                     00:04:00.819 - 00:04:03.429
+
+225 IR               >↓Yeah ↓yeah<
+                     00:04:03.606 - 00:04:04.450
+
+226 DialogueAct_IR   ACKNOWLEDGEMENT
+                     00:04:03.606 - 00:04:04.450
+
+227 AnnIR_IR_span    
+                     00:04:03.606 - 00:04:04.450
+
+228 AnnIR_IR_tag     NONE
+                     00:04:03.606 - 00:04:04.450
+
+229 IR               It's probably a-an American thing anyway. hh
+                     00:04:04.450 - 00:04:08.017
+
+230 DialogueAct_IR   STATEMENT
+                     00:04:04.450 - 00:04:08.017
+
+231 AnnIR_IR_span    
+                     00:04:04.450 - 00:04:08.017
+
+232 AnnIR_IR_tag     NONE
+                     00:04:04.450 - 00:04:08.017
+
+233 KH               Yeah
+                     00:04:07.819 - 00:04:08.614
+
+234 DialogueAct_KH   ACKNOWLEDGEMENT
+                     00:04:07.819 - 00:04:08.614
+
+235 AnnIR_KH_span    
+                     00:04:07.819 - 00:04:08.614
+
+236 AnnIR_KH_tag     NONE
+                     00:04:07.819 - 00:04:08.614
+
+237 IR               →[But um] (0.4)  They were kind of u:::h (0.4) the first to introduce like the the >flavored cigarrettes you know? 
+                     00:04:08.213 - 00:04:17.250
+
+238 DialogueAct_IR   STATEMENT
+                     00:04:08.213 - 00:04:17.250
+
+239 AnnIR_IR_span    the flavored cigarettes
+                     00:04:08.213 - 00:04:17.250
+
+240 AnnIR_IR_tag     LEX_CALQUE[SP]
+                     00:04:08.213 - 00:04:17.250
+
+241 IR               The ones that you::< (0.4) could breaK the ↑filter and change to a specific flavor?
+                     00:04:17.250 - 00:04:23.409
+
+242 DialogueAct_IR   STATEMENT
+                     00:04:17.250 - 00:04:23.409
+
+243 AnnIR_IR_span    
+                     00:04:17.250 - 00:04:23.409
+
+244 AnnIR_IR_tag     NONE
+                     00:04:17.250 - 00:04:23.409
+
+245 KH                O::h. (1.6) 
+                     00:04:23.584 - 00:04:25.450
+
+246 DialogueAct_KH   EXPRESSIVE
+                     00:04:23.584 - 00:04:25.450
+
+247 AnnIR_KH_span    
+                     00:04:23.584 - 00:04:25.450
+
+248 AnnIR_KH_tag     NONE
+                     00:04:23.584 - 00:04:25.450
+
+249 KH               →I never (0.2) saw that here on the shop.
+                     00:04:25.450 - 00:04:28.196
+
+250 DialogueAct_KH   STATEMENT
+                     00:04:25.450 - 00:04:28.196
+
+251 AnnIR_KH_span    on the shop
+                     00:04:25.450 - 00:04:28.196
+
+252 AnnIR_KH_tag     PREP_TRANS[NL]
+                     00:04:25.450 - 00:04:28.196
+
+253 IR               →Yeah yeah th-that was >you know< back when Jesus walked the earth way before $w(h)ay before$ um Whatsapp and way before electronic cigarrettes like [uh::] 
+                     00:04:28.403 - 00:04:39.997
+
+254 DialogueAct_IR   STATEMENT
+                     00:04:28.403 - 00:04:39.997
+
+255 AnnIR_IR_span    
+                     00:04:28.403 - 00:04:39.997
+
+256 AnnIR_IR_tag     NONE
+                     00:04:28.403 - 00:04:39.997
+
+257 KH                                                                                                                                                                    [Yeah well] 
+                     00:04:39.421 - 00:04:40.075
+
+258 DialogueAct_KH   ACKNOWLEDGEMENT
+                     00:04:39.421 - 00:04:40.075
+
+259 AnnIR_KH_span    
+                     00:04:39.421 - 00:04:40.075
+
+260 AnnIR_KH_tag     NONE
+                     00:04:39.421 - 00:04:40.075
+
+261 KH               How old do you think I am? heh heh
+                     00:04:40.075 - 00:04:45.196
+
+262 DialogueAct_KH   QUESTION
+                     00:04:40.075 - 00:04:45.196
+
+263 AnnIR_KH_span    
+                     00:04:40.075 - 00:04:45.196
+
+264 AnnIR_KH_tag     NONE
+                     00:04:40.075 - 00:04:45.196
+
+265 IR               Oh well (0.8) 
+                     00:04:45.426 - 00:04:47.000
+
+266 DialogueAct_IR   ACKNOWLEDGEMENT
+                     00:04:45.426 - 00:04:47.000
+
+267 AnnIR_IR_span    
+                     00:04:45.426 - 00:04:47.000
+
+268 AnnIR_IR_tag     NONE
+                     00:04:45.426 - 00:04:47.000
+
+269 IR               →I think we sum together quite a bunch of years now heh heh
+                     00:04:47.000 - 00:04:50.014
+
+270 DialogueAct_IR   STATEMENT
+                     00:04:47.000 - 00:04:50.014
+
+271 AnnIR_IR_span    sum together
+                     00:04:47.000 - 00:04:50.014
+
+272 AnnIR_IR_tag     LEX_CALQUE[SP]
+                     00:04:47.000 - 00:04:50.014
+
