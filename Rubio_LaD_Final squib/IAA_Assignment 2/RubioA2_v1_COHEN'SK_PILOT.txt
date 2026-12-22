@@ -1,0 +1,164 @@
+Output created: 12/20/26 16:50:46
+
+NaN	: a kappa value of "NaN" usually indicates a division by zero
+0	: a kappa value of "0" replaces a value < 0 (negative kappa), as opposed to the value "0.000"
+
+Number of files involved: 2
+Number of selected tiers: 2
+Number of pairs of tiers in the comparison: 2
+Required minimal overlap percentage: 60%
+
+Global results of all files and all tiers:
+value	kappa	kappa_max	raw agreement
+LEX_CALQUE[NL]	0.5882	0.5882	0.8571
+LEX_CALQUE[SP]	0.0000	0.0000	0.8929
+PRAG_CF[NL]	0.0000	0.0000	0.9286
+PRAG_CF[SP]	0.5227	0.5227	0.8929
+PREP_TRANS[NL]	0.5227	0.5227	0.8929
+PREP_TRANS[SP]	0.0000	0.0000	0.9643
+SYN_ORDER[NL]	0.7812	0.7812	0.9643
+SYN_ORDER[SP]	0.7812	0.7812	0.9643
+SYN_ORDER[nc]	0.0000	0.0000	0.9286
+
+Global kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.3778	0.3778	0.4286
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.6981	0.6981	0.7500
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	LEX_CALQUE[NL]	LEX_CALQUE[SP]	PRAG_CF[NL]	PRAG_CF[SP]	PREP_TRANS[NL]	PREP_TRANS[SP]	SYN_ORDER[NL]	SYN_ORDER[SP]	SYN_ORDER[nc]	Unmatched	
+LEX_CALQUE[NL]	4	0	2	0	0	0	0	0	0	2	
+LEX_CALQUE[SP]	0	0	0	0	0	0	0	0	0	3	
+PRAG_CF[NL]	0	0	0	0	0	0	0	0	0	0	
+PRAG_CF[SP]	0	0	0	2	0	0	0	0	0	3	
+PREP_TRANS[NL]	0	0	0	0	2	0	0	0	2	1	
+PREP_TRANS[SP]	0	0	0	0	0	0	0	0	0	1	
+SYN_ORDER[NL]	0	0	0	0	0	0	2	0	0	1	
+SYN_ORDER[SP]	0	0	0	0	0	0	0	2	0	1	
+SYN_ORDER[nc]	0	0	0	0	0	0	0	0	0	0	
+Unmatched	0	0	0	0	0	0	0	0	0	0	
+
+
+Global per value agreement table:
+LEX_CALQUE[NL]
+4	0
+4	20
+
+LEX_CALQUE[SP]
+0	0
+3	25
+
+PRAG_CF[NL]
+0	2
+0	26
+
+PRAG_CF[SP]
+2	0
+3	23
+
+PREP_TRANS[NL]
+2	0
+3	23
+
+PREP_TRANS[SP]
+0	0
+1	27
+
+SYN_ORDER[NL]
+2	0
+1	25
+
+SYN_ORDER[SP]
+2	0
+1	25
+
+SYN_ORDER[nc]
+0	2
+0	26
+
+======================================================
+Overall results per tier combination
+
+Tier combination: Pilot_IR:Pilot_IR
+Per value:
+value	kappa	kappa_max	raw agreement
+LEX_CALQUE[SP]	0.0000	0.0000	0.7500
+PRAG_CF[SP]	0.4375	0.4375	0.7500
+PREP_TRANS[SP]	0.0000	0.0000	0.9167
+SYN_ORDER[SP]	0.7500	0.7500	0.9167
+
+Overall kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.2500	0.2500	0.3333
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+1.0000	1.0000	1.0000
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	LEX_CALQUE[SP]	PRAG_CF[SP]	PREP_TRANS[SP]	SYN_ORDER[SP]	Unmatched	
+LEX_CALQUE[SP]	0	0	0	0	3	
+PRAG_CF[SP]	0	2	0	0	3	
+PREP_TRANS[SP]	0	0	0	0	1	
+SYN_ORDER[SP]	0	0	0	2	1	
+Unmatched	0	0	0	0	0	
+------------------------------------------------------
+
+Tier combination: Pilot_KH:Pilot_KH
+Per value:
+value	kappa	kappa_max	raw agreement
+LEX_CALQUE[NL]	0.5000	0.5000	0.7500
+PRAG_CF[NL]	0.0000	0.0000	0.8750
+PREP_TRANS[NL]	0.4783	0.4783	0.8125
+SYN_ORDER[NL]	0.7647	0.7647	0.9375
+SYN_ORDER[nc]	0.0000	0.0000	0.8750
+
+Overall kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.3846	0.3846	0.5000
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.5556	0.5556	0.6667
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	LEX_CALQUE[NL]	PRAG_CF[NL]	PREP_TRANS[NL]	SYN_ORDER[NL]	SYN_ORDER[nc]	Unmatched	
+LEX_CALQUE[NL]	4	2	0	0	0	2	
+PRAG_CF[NL]	0	0	0	0	0	0	
+PREP_TRANS[NL]	0	0	2	0	2	1	
+SYN_ORDER[NL]	0	0	0	2	0	1	
+SYN_ORDER[nc]	0	0	0	0	0	0	
+Unmatched	0	0	0	0	0	0	
+------------------------------------------------------
+
+End of global results.
+################################################
+
+Results per individual tier combination: kappa,	kappa_max,	raw agreement
+File 1: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_IR.eaf Tier 1: Pilot_IR
+File 2: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_AH.eaf Tier 2: Pilot_IR
+LEX_CALQUE[SP]	0.0000	0.0000	0.7500
+PRAG_CF[SP]	0.4375	0.4375	0.7500
+PREP_TRANS[SP]	0.0000	0.0000	0.9167
+SYN_ORDER[SP]	0.7500	0.7500	0.9167
+
+File 1: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_IR.eaf Tier 1: Pilot_KH
+File 2: file:///C:/Users/ricar/Downloads/Language as data 2026/Assignment 2/RubioI_Assignment2_submission_files/RubioA2_v1_AH.eaf Tier 2: Pilot_KH
+LEX_CALQUE[NL]	0.5000	0.5000	0.7500
+PRAG_CF[NL]	0.0000	0.0000	0.8750
+PREP_TRANS[NL]	0.4783	0.4783	0.8125
+SYN_ORDER[NL]	0.7647	0.7647	0.9375
+SYN_ORDER[nc]	0.0000	0.0000	0.8750
+
