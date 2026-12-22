@@ -1,0 +1,9 @@
+NOTES ON AMR IMAGES
+
+- I found out about this website using this exact prompt on ChatGPT, on December 19, 2026:
+"Find free online tools to generate AMR representations without having to download stuff or using giant chunks of code in my jupyter notebook"
+
+- All the AMR representations available in this folder were generated using the parser available online at the following link:
+https://hanlp.hankcs.com/en/demos/amr.html 
+
+I do not take any credit for these images and I only used them for analysis in the Final Squib submitted via CANVAS. 
